@@ -13,10 +13,10 @@
 
 ## Сайты, которые можно открыть
 
-| Проект | Что посмотреть |
+| [A.CAKE · сайт кондитерской](https://a-cake.ru) | [Школа терапии от Dr.Tamuna](https://school-drtamuna.ru) |
 | --- | --- |
-| [A.CAKE](https://a-cake.ru) | Выберите начинку торта, соберите заказ и перейдите из корзины в мессенджер. Кондитерская сама обновляет ассортимент через Sanity CMS. |
-| [Школа терапии от Dr.Tamuna](https://school-drtamuna.ru) | На странице курса можно посмотреть форматы занятий и полистать пособие до записи. Сайт использует Tailwind CSS и GSAP. |
+| [![Главная страница кондитерской A.CAKE](https://raw.githubusercontent.com/cybertrap995/cybertrap995/master/previews/acake.jpg)](https://a-cake.ru) | [![Главная страница Школы терапии](https://raw.githubusercontent.com/cybertrap995/cybertrap995/master/previews/school.jpg)](https://school-drtamuna.ru) |
+| Выберите начинку торта, соберите заказ и перейдите из корзины в мессенджер. Кондитерская сама обновляет ассортимент через Sanity CMS. | Посмотрите форматы занятий и полистайте пособие до записи. Сайт использует Tailwind CSS и GSAP. |
 
 ## Другие проекты
 
